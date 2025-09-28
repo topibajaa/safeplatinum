@@ -29,5 +29,37 @@
 }			
 
 /* ads */
-.ads-square{width:300px;height:250px;background:#428bca;color:#fff;line-height:250px;text-align:center;margin:auto}
-.ads-horizontal{width:100%;height:90px;background:#428bca;color:#fff;line-height:90px;text-align:center}
+.ads-square {
+  width: auto;          /* biar ikut konten */
+  height: auto;         /* jangan fixed */
+  background: none;     /* hapus background biru */
+  color: inherit;       /* biar normal */
+  line-height: normal;  /* biar gak kepaksa */
+  text-align: center;   /* tetap rata tengah */
+  margin: 20px auto;    /* jarak atas bawah */
+}
+
+.ads-square img,
+.ads-square iframe {
+  max-width: 100%;      /* responsif */
+  height: auto;         /* jaga proporsi */
+  display: inline-block;
+}
+
+
+.ads-horizontal {
+  width: auto;          /* biar ikut konten */
+  height: auto;         /* jangan fixed height */
+  background: none;     /* hapus background warna biru */
+  color: inherit;       /* biar ikut teks default */
+  line-height: normal;  /* biar teks/iframe normal */
+  text-align: center;   /* iklan tetap rata tengah */
+  margin: 20px auto;    /* beri jarak atas bawah */
+}
+
+.ads-horizontal img,
+.ads-horizontal iframe {
+  max-width: 100%;      /* responsif */
+  height: auto;         /* biar proporsional */
+  display: inline-block;
+}
